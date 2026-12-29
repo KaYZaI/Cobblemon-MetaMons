@@ -1,14 +1,7 @@
 {
   "pokemon": {
     "species": "cobblemon:ragingbolt",
-    "level": 100,
-    "tera_type": "electric",
-    "moves": [
-      "thunderclap",
-      "dragonpulse",
-      "thunder",
-      "calmmind"
-    ]
+    "level": 100
   },
   "raid_tier": "TIER_SEVEN",
   "raid_type": "ELECTRIC",

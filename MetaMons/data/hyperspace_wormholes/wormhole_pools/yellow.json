@@ -1,4 +1,5 @@
 {
+  "replace": true,
   "pokemon": [
     "magcargo",
     "medicham",
@@ -14,15 +15,66 @@
     "regice",
     "registeel",
     "groudon",
-    "palkia",
+    {
+      "pokemon": "palkia",
+      "party": [
+        "uxie",
+        "mesprit",
+        "azelf"
+      ]
+    },
     "heatran",
-    "regigigas",
+    {
+      "pokemon": "regigigas",
+      "party": [
+        "regirock",
+        "regice",
+        "registeel"
+      ]
+    },
+    {
+      "pokemon": "giratina",
+      "party": [
+        "dialga",
+        "palkia"
+      ]
+    },
+    {
+      "pokemon": "eternatus",
+      "party": [
+        "zacian",
+        "zamazenta"
+      ]
+    },
+    {
+      "pokemon": "pecharunt",
+      "party": [
+        "terapagos",
+        "ogerpon"
+      ]
+    },
+    {
+      "pokemon": "ironcrown",
+      "party": [
+        "ironleaves",
+        "ironboulder"
+      ]
+    },
     "darkrai",
+    "genesect",
     "marshadow",
-    "spectrier",
-    "regidrago",
-    "tinglu",
+    "zeraora",
     "meltan",
-    "pecharunt"
+    "melmetal",
+    "typenull",
+    "silvally",
+    "regieleki",
+    "regidrago",
+    "zamazenta",
+    "kubfu",
+    "urshifu",
+    "spectrier",
+    "tinglu",
+    "ironboulder"
   ]
 }

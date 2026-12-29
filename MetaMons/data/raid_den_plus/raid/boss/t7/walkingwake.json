@@ -1,14 +1,7 @@
 {
   "pokemon": {
     "species": "cobblemon:walkingwake",
-    "level": 100,
-    "tera_type": "water",
-    "moves": [
-      "hydrosteam",
-      "dragonpulse",
-      "flamethrower",
-      "hydropump"
-    ]
+    "level": 100
   },
   "raid_tier": "TIER_SEVEN",
   "raid_type": "WATER",

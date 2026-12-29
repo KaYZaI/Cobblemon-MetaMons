@@ -1,4 +1,5 @@
 {
+  "replace": true,
   "pokemon": [
     "nuzleaf",
     "grumpig",
@@ -17,17 +18,49 @@
     "virizion",
     "raikou",
     "entei",
-    "dialga",
+    {
+      "pokemon": "dialga",
+      "party": [
+        "uxie",
+        "mesprit",
+        "azelf"
+      ]
+    },
     "reshiram",
     "zekrom",
     "xerneas",
+    {
+      "pokemon": "zygarde",
+      "party": [
+        "xerneas",
+        "yveltal"
+      ]
+    },
+    {
+      "pokemon": "calyrex",
+      "party": [
+        "glastrier",
+        "spectrier"
+      ]
+    },
+    {
+      "pokemon": "ogerpon",
+      "party": [
+        "okidogi",
+        "munkidori",
+        "fezandipiti"
+      ]
+    },
     "celebi",
     "shaymin",
-    "zacian",
-    "zamazenta",
-    "calyrex",
+    "tapulele",
+    "tapubulu",
+    "zarude",
     "wochien",
-    "typenull",
-    "genesect"
+    "zacian",
+    "okidogi",
+    "munkidori",
+    "fezandipiti",
+    "ironleaves"
   ]
 }

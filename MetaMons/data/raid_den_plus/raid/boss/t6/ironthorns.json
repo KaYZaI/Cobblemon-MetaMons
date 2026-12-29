@@ -1,0 +1,9 @@
+{
+  "pokemon": {
+    "species": "cobblemon:ironthorns"
+  },
+  "raid_tier": "TIER_SIX",
+  "raid_type": "NORMAL",
+  "raid_feature": "TERA",
+  "weight": 1.0
+}

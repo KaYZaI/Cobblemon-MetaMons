@@ -1,27 +1,11 @@
-modLoader = "javafml"
-loaderVersion = "[2,)"
-license = "All-Rights-Reserved"
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
 
 [[mods]]
-modId = "zz_metamons"
-version = "2.0.0"
-displayName = "MetaMons"
-authors = "MetaMons"
-description = '''
-Adds Celesteela (#797) and animated Iron Boulder (#1022), disables natural spawns for all 125 Legendaries/Mythicals/Ultra Beasts/Paradoxes, balances non-Boss Legendaries across Raid Den Plus & Hyperspace/Wormholes, and adds 7 scripted Super-Bosses (7-Star Raids + dedicated multi-phase H&W Boss Ultra Worlds).
-'''
-logoFile = "pack.png"
-
-[[dependencies.zz_metamons]]
-modId = "cobblemon"
-type = "required"
-versionRange = "[1.8.0,)"
-ordering = "AFTER"
-side = "BOTH"
-
-[[dependencies.zz_metamons]]
-modId = "z_atm_x_msd"
-type = "optional"
-versionRange = "*"
-ordering = "AFTER"
-side = "BOTH"
+modId="zz_metamons"
+version="1.0.0+1.8.4"
+displayName="MetaMons"
+description="""
+Adds Celesteela (#797) and animated Iron Boulder (#1022) for Cobblemon 1.8.4F, disables natural world spawns for Legendaries/Mythicals/Paradoxes/Ultra Beasts, sets 6-star Tera Raids for Classic Paradoxes, and configures 7-star Raids + colored Ultra Wormholes with 20 special party conditions.
+"""

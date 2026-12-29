@@ -1,14 +1,7 @@
 {
   "pokemon": {
     "species": "cobblemon:ironleaves",
-    "level": 100,
-    "tera_type": "grass",
-    "moves": [
-      "psyblade",
-      "leafblade",
-      "sacredsword",
-      "swordsdance"
-    ]
+    "level": 100
   },
   "raid_tier": "TIER_SEVEN",
   "raid_type": "GRASS",

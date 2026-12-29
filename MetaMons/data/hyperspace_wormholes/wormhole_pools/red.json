@@ -1,4 +1,5 @@
 {
+  "replace": true,
   "pokemon": [
     "swellow",
     "altaria",
@@ -10,7 +11,13 @@
     "togekiss"
   ],
   "legendaries": [
-    "articuno",
+    {
+      "pokemon": "articuno",
+      "party": [
+        "zapdos",
+        "moltres"
+      ]
+    },
     "zapdos",
     "moltres",
     "cresselia",
@@ -19,17 +26,37 @@
     "thundurus",
     "yveltal",
     {
-      "pokemon": "landorus",
+      "pokemon": "rayquaza",
       "party": [
-        "tornadus",
-        "thundurus"
+        "groudon",
+        "kyogre"
       ]
     },
+    {
+      "pokemon": "landorus",
+      "party": [
+        "thundurus",
+        "tornadus"
+      ]
+    },
+    {
+      "pokemon": "arceus",
+      "party": [
+        "dialga",
+        "palkia",
+        "giratina"
+      ]
+    },
+    "mew",
     "victini",
     "jirachi",
     "enamorus",
+    "volcanion",
+    "tapukoko",
     "chiyu",
     "koraidon",
+    "gougingfire",
+    "ragingbolt",
     "diancie",
     "magearna",
     "meloetta"

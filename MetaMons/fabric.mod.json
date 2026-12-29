@@ -1,24 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "zz_metamons",
-  "version": "2.0.0",
+  "version": "1.0.0+1.8.4",
   "name": "MetaMons",
-  "description": "Adds Celesteela (#797) and animated Iron Boulder (#1022), disables natural spawns for all 125 Legendaries/Mythicals/Ultra Beasts/Paradoxes, balances non-Boss Legendaries across Raid Den Plus & Hyperspace/Wormholes, and adds 7 scripted Super-Bosses (7-Star Raids + dedicated multi-phase H&W Boss Ultra Worlds).",
+  "description": "Adds Celesteela (#797) and animated Iron Boulder (#1022) for Cobblemon 1.8.4F, disables natural world spawns for Legendaries/Mythicals/Paradoxes/Ultra Beasts, configures 6-star Tera Raids for Classic Paradoxes, 7-star Raids + colored Ultra Wormholes with 20 special party unlock conditions for Legendaries/Mythicals/Legendary Paradoxes, and keeps Necrozma exclusive to Hyperspace & Wormholes' boss.",
   "authors": [
     "MetaMons"
   ],
-  "license": "All-Rights-Reserved",
-  "icon": "pack.png",
+  "license": "MIT",
   "environment": "*",
   "depends": {
-    "fabricloader": ">=0.16.0",
-    "minecraft": "1.21.1",
-    "cobblemon": ">=1.8.0"
-  },
-  "suggests": {
-    "z_atm_x_msd": "*",
-    "hyperspace_wormholes": "*",
-    "raid_den_plus": "*",
-    "cobblemonraiddens": "*"
+    "cobblemon": ">=1.7.0"
   }
 }

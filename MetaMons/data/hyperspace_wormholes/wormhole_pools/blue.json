@@ -1,4 +1,5 @@
 {
+  "replace": true,
   "pokemon": [
     "quagsire",
     "lombre",
@@ -23,13 +24,47 @@
         "raikou"
       ]
     },
-    "mew",
+    {
+      "pokemon": "kyurem",
+      "party": [
+        "reshiram",
+        "zekrom"
+      ]
+    },
+    {
+      "pokemon": "keldeo",
+      "party": [
+        "cobalion",
+        "terrakion",
+        "virizion"
+      ]
+    },
+    {
+      "pokemon": "manaphy",
+      "party": [
+        "phione"
+      ]
+    },
+    {
+      "pokemon": "terapagos",
+      "party": [
+        "miraidon",
+        "koraidon"
+      ]
+    },
+    {
+      "pokemon": "walkingwake",
+      "party": [
+        "ragingbolt",
+        "gougingfire"
+      ]
+    },
+    "deoxys",
     "phione",
-    "manaphy",
-    "keldeo",
+    "tapufini",
     "glastrier",
     "chienpao",
     "miraidon",
-    "regieleki"
+    "hoopa"
   ]
 }
