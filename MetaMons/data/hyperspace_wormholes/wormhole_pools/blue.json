@@ -46,25 +46,15 @@
       ]
     },
     {
-      "pokemon": "terapagos",
-      "party": [
-        "miraidon",
-        "koraidon"
-      ]
-    },
-    {
       "pokemon": "walkingwake",
       "party": [
         "ragingbolt",
         "gougingfire"
       ]
     },
-    "deoxys",
     "phione",
-    "tapufini",
     "glastrier",
     "chienpao",
-    "miraidon",
-    "hoopa"
+    "miraidon"
   ]
 }

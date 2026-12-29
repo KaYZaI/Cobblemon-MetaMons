@@ -30,37 +30,16 @@
     "zekrom",
     "xerneas",
     {
-      "pokemon": "zygarde",
-      "party": [
-        "xerneas",
-        "yveltal"
-      ]
-    },
-    {
       "pokemon": "calyrex",
       "party": [
         "glastrier",
         "spectrier"
       ]
     },
-    {
-      "pokemon": "ogerpon",
-      "party": [
-        "okidogi",
-        "munkidori",
-        "fezandipiti"
-      ]
-    },
     "celebi",
     "shaymin",
-    "tapulele",
-    "tapubulu",
-    "zarude",
     "wochien",
     "zacian",
-    "okidogi",
-    "munkidori",
-    "fezandipiti",
     "ironleaves"
   ]
 }
