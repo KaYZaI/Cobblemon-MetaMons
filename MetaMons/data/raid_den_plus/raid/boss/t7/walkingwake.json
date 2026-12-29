@@ -1,0 +1,21 @@
+{
+  "pokemon": {
+    "species": "cobblemon:walkingwake",
+    "level": 100,
+    "tera_type": "water",
+    "moves": [
+      "hydrosteam",
+      "dragonpulse",
+      "flamethrower",
+      "hydropump"
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "WATER",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0
+}

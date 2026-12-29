@@ -1,0 +1,21 @@
+{
+  "pokemon": {
+    "species": "cobblemon:ironleaves",
+    "level": 100,
+    "tera_type": "grass",
+    "moves": [
+      "psyblade",
+      "leafblade",
+      "sacredsword",
+      "swordsdance"
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "GRASS",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0
+}

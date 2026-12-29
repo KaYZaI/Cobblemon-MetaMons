@@ -1,0 +1,45 @@
+{
+  "target": "cobblemon:celesteela",
+  "implemented": true,
+  "baseScale": 0.85,
+  "hitbox": {
+    "width": 2.5,
+    "height": 6.5,
+    "fixed": false
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-4",
+      "times": [
+        "any"
+      ],
+      "drowsyChance": 0.0014,
+      "rouseChance": 0.0042
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "walkSpeed": 0.18,
+        "avoidsLand": false
+      },
+      "fly": {
+        "canFly": true,
+        "flySpeedHorizontal": 0.35
+      },
+      "swim": {
+        "avoidsWater": true,
+        "canSwimInWater": false,
+        "canBreatheUnderwater": false
+      }
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": true,
+      "willFlee": false
+    }
+  }
+}

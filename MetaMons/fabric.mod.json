@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "zz_metamons",
+  "version": "1.0.0",
+  "name": "MetaMons",
+  "description": "Adds Celesteela (#797) and animated Iron Boulder (#1022) for Cobblemon 1.8.4+, disables natural world spawns for all Legendaries, Mythicals, Ultra Beasts, and Paradox Pokemon, and integrates all 6 Paradox Legendaries into Raid Den Plus (7-Star Raids) and Hyperspace & Wormholes.",
+  "authors": [
+    "MetaMons"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "pack.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "cobblemon": ">=1.8.0"
+  },
+  "suggests": {
+    "z_atm_x_msd": "*",
+    "hyperspace_wormholes": "*",
+    "raid_den_plus": "*",
+    "cobblemonraiddens": "*"
+  }
+}

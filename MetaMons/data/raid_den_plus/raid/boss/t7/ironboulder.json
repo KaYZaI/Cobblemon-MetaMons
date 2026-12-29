@@ -1,0 +1,21 @@
+{
+  "pokemon": {
+    "species": "cobblemon:ironboulder",
+    "level": 100,
+    "tera_type": "rock",
+    "moves": [
+      "mightycleave",
+      "psychocut",
+      "sacredsword",
+      "swordsdance"
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "ROCK",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0
+}

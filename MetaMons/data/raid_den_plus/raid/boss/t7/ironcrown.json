@@ -1,0 +1,21 @@
+{
+  "pokemon": {
+    "species": "cobblemon:ironcrown",
+    "level": 100,
+    "tera_type": "steel",
+    "moves": [
+      "tachyoncutter",
+      "flashcannon",
+      "futuresight",
+      "sacredsword"
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "STEEL",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0
+}

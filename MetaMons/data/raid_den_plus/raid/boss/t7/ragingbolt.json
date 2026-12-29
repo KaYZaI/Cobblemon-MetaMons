@@ -1,0 +1,21 @@
+{
+  "pokemon": {
+    "species": "cobblemon:ragingbolt",
+    "level": 100,
+    "tera_type": "electric",
+    "moves": [
+      "thunderclap",
+      "dragonpulse",
+      "thunder",
+      "calmmind"
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "ELECTRIC",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0
+}
