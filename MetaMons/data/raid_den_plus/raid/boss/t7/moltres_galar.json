@@ -1,0 +1,23 @@
+{
+  "pokemon": {
+    "species": "cobblemon:moltres",
+    "level": 100,
+    "aspects": [
+      "galarian"
+    ],
+    "custom_properties": [
+      {
+        "name": "galarian",
+        "value": true
+      }
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "DARK",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 0.75
+}

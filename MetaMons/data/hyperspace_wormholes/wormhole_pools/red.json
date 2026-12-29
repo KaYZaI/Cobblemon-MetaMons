@@ -57,6 +57,26 @@
     "ragingbolt",
     "diancie",
     "magearna",
-    "meloetta"
+    "meloetta",
+    {
+      "pokemon": "zapdos galarian",
+      "weight": 0.75
+    },
+    {
+      "pokemon": "moltres galarian",
+      "weight": 0.75
+    },
+    {
+      "pokemon": "articuno galarian",
+      "weight": 0.75,
+      "party": [
+        "zapdos galarian",
+        "moltres galarian"
+      ]
+    },
+    {
+      "pokemon": "magearna paint_color=original",
+      "weight": 0.2
+    }
   ]
 }

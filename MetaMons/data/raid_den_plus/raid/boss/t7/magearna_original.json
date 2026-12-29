@@ -1,0 +1,23 @@
+{
+  "pokemon": {
+    "species": "cobblemon:magearna",
+    "level": 100,
+    "aspects": [
+      "original-color"
+    ],
+    "custom_properties": [
+      {
+        "name": "paint_color",
+        "value": "original"
+      }
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "STEEL",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 0.2
+}
