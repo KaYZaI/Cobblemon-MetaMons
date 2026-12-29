@@ -1,0 +1,28 @@
+{
+  "pokemon": [
+    "magcargo",
+    "medicham",
+    "hippowdon",
+    "abomasnow",
+    "crustle",
+    "sableye",
+    "steelix",
+    "clefable"
+  ],
+  "legendaries": [
+    "regirock",
+    "regice",
+    "registeel",
+    "groudon",
+    "palkia",
+    "heatran",
+    "regigigas",
+    "darkrai",
+    "marshadow",
+    "spectrier",
+    "regidrago",
+    "tinglu",
+    "meltan",
+    "pecharunt"
+  ]
+}

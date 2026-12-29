@@ -1,0 +1,54 @@
+{
+  "pokemon": {
+    "species": "cobblemon:giratina",
+    "level": 100,
+    "tera_type": "ghost",
+    "moves": [
+      "shadowforce",
+      "dragonpulse",
+      "earthpower",
+      "calmmind"
+    ],
+    "ability": "levitate",
+    "nature": "modest",
+    "evs": {
+      "def": 252,
+      "spd": 252,
+      "spa": 6
+    },
+    "custom_properties": [
+      {
+        "name": "orb_forme",
+        "value": "origin"
+      }
+    ]
+  },
+  "raid_tier": "TIER_SEVEN",
+  "raid_type": "GHOST",
+  "raid_feature": "TERA",
+  "loot_table": {
+    "id": "raid_den_plus:raid/legendary/tera",
+    "replace": true
+  },
+  "weight": 1.0,
+  "script": {
+    "join:1": [
+      "SHIELD_UP",
+      "USE_MOVE_calmmind_1"
+    ],
+    "hp:0.75": [
+      "RESET_PLAYER",
+      "BOSS_DEF_1"
+    ],
+    "hp:0.5": [
+      "RESET_BOSS",
+      "SHIELD_UP",
+      "USE_MOVE_calmmind_1"
+    ],
+    "hp:0.25": [
+      "RESET_PLAYER",
+      "BOSS_SPA_1",
+      "BOSS_SPD_1"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "pokemon": [
+    "swellow",
+    "altaria",
+    "yanmega",
+    "sigilyph",
+    "swanna",
+    "drifblim",
+    "skarmory",
+    "togekiss"
+  ],
+  "legendaries": [
+    "articuno",
+    "zapdos",
+    "moltres",
+    "cresselia",
+    "hooh",
+    "tornadus",
+    "thundurus",
+    "yveltal",
+    {
+      "pokemon": "landorus",
+      "party": [
+        "tornadus",
+        "thundurus"
+      ]
+    },
+    "victini",
+    "jirachi",
+    "enamorus",
+    "chiyu",
+    "koraidon",
+    "diancie",
+    "magearna",
+    "meloetta"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "pokemon": [
+    "quagsire",
+    "lombre",
+    "floatzel",
+    "stunfisk",
+    "barbaracle",
+    "jellicent",
+    "azumarill"
+  ],
+  "legendaries": [
+    "uxie",
+    "mesprit",
+    "azelf",
+    "lugia",
+    "latias",
+    "latios",
+    "kyogre",
+    {
+      "pokemon": "suicune",
+      "party": [
+        "entei",
+        "raikou"
+      ]
+    },
+    "mew",
+    "phione",
+    "manaphy",
+    "keldeo",
+    "glastrier",
+    "chienpao",
+    "miraidon",
+    "regieleki"
+  ]
+}
